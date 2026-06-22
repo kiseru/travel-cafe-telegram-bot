@@ -1,0 +1,1 @@
+rootProject.name = "travel-cafe-telegram-bot"
