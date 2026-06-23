@@ -12,5 +12,5 @@ dependencies {
 }
 
 application {
-    mainClass.set("MainKt")
+    mainClass.set("ru.kiseru.MainKt")
 }
